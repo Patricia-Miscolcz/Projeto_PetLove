@@ -1,0 +1,194 @@
+body{
+    background-color: #54CCDA;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #faf279;
+    height: 25vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav{
+    
+    background-image: url(./img/osso_fundo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    width: 40%;
+    max-width: 650px;   
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    align-items: center;
+    margin-top: 90px;
+}
+
+li{
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 65px;
+}
+
+li:hover{
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.patinhas{
+    height: 120%;
+    width: auto;
+    transform: rotate(39deg);
+}
+
+.container{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header img{
+    height: 150px;
+    width: auto;
+    border-radius: 50px 10px 50px 10px;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70vh;
+}
+
+.container_esq{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+p{
+    font-size: 32px;
+    color: rgb(19, 18, 17);
+    font-weight: 400;
+    margin: 18px;
+}
+
+h1{
+    font-size: 42px;
+   color: rgb(19, 18, 17);
+    font-weight: bold;
+    margin: 18px;
+}
+
+.container_dir{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 50px;
+}
+
+main img{
+    width: 310px;
+    border-radius: 25px;
+}
+
+button{
+    width: 25%;
+    height: 45px;
+    border-radius: 8px;
+    color: #302021;
+    font-size: 16px;
+    font-weight:400;
+    border: none;
+    background-color: #97B714;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: #4b5e03;
+    font-weight: 700;
+    color: wheat;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(48, 46, 46, 0.15);
+}
+
+footer{
+    background-color: #faf279;
+    height: 5vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.icones{
+    display: flex;
+    justify-content: space-around;
+    width: 10%;
+}
+
+.icones img:hover {
+  transform: scale(1.4); /* aumenta levemente */
+  filter: brightness(1.0); /* deixa mais claro */
+}
+
+footer img{
+    width: 32px;
+}
+
+.modal {
+  display: none; /* começa escondido */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); /* fundo semitransparente */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Conteúdo do modal */
+.modal-conteudo {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 350px;
+  position: relative;
+}
+
+/* Imagem dentro do modal */
+.modal-img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* Botão de fechar */
+.fechar-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.fechar-btn:hover {
+  background-color: #ff4b4b;
+}
